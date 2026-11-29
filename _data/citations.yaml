@@ -1,5 +1,25 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: pubmed:41690812
+  title: Trends in Neuroradiology Fellowship Positions and Match Outcomes in the United
+    States, 2009 to 2025.
+  authors:
+  - Ajay Malhotra
+  - Keervani Kandala
+  - Dheeman Futela
+  - Raj Moily
+  - Seyedmehdi Payabvash
+  - Dhairya A Lakhani
+  - Dheeraj Gandhi
+  - Bruno A Policeni
+  - Cristopher Whitlow
+  - Max Wintermark
+  publisher: AJNR. American journal of neuroradiology
+  date: '2026-10-01'
+  link: https://pubmed.ncbi.nlm.nih.gov/41690812/
+  plugin: pubmed-direct.py
+  file: pubmed.yaml
+  doi: 10.3174/ajnr.A9233
 - id: pubmed:42575804
   title: National Trends in NIH Funding and Clinician-Scientist Participation Across
     Diagnostic Radiology, Interventional Radiology, and Radiation Oncology (2012-2025).
@@ -21,26 +41,6 @@
   plugin: pubmed-direct.py
   file: pubmed.yaml
   doi: 10.1016/j.acra.2026.07.035
-- id: pubmed:41690812
-  title: Trends in Neuroradiology Fellowship Positions and Match Outcomes in the United
-    States, 2009 to 2025.
-  authors:
-  - Ajay Malhotra
-  - Keervani Kandala
-  - Dheeman Futela
-  - Raj Moily
-  - Seyedmehdi Payabvash
-  - Dhairya A Lakhani
-  - Dheeraj Gandhi
-  - Bruno A Policeni
-  - Cristopher Whitlow
-  - Max Wintermark
-  publisher: AJNR. American journal of neuroradiology
-  date: '2026-10-01'
-  link: https://pubmed.ncbi.nlm.nih.gov/41690812/
-  plugin: pubmed-direct.py
-  file: pubmed.yaml
-  doi: 10.3174/ajnr.A9233
 - id: pubmed:42711089
   title: 'Trends in CT Angiography of the Head and Neck, 2017-2024: Provider Volume,
     Specialty Distribution, and Workforce Implications.'
@@ -64,6 +64,33 @@
   plugin: pubmed-direct.py
   file: pubmed.yaml
   doi: 10.3174/ajnr.A9627
+- id: pubmed:41791836
+  title: 'Current State of Artificial Intelligence Adoption and Implementation in
+    Neuroradiology Departments: Insights from a US National Survey.'
+  authors:
+  - Max Wintermark
+  - Jason W Allen
+  - Rahul Bhala
+  - Colin Derdeyn
+  - Ajay Gupta
+  - Christopher P Hess
+  - Joseph M Hoxworth
+  - Thierry Huisman
+  - Mahesh V Jayaraman
+  - Ajay Malhotra
+  - Alexander M McKinney
+  - Mahmud Mossa-Basha
+  - Bruno Policeni
+  - Tina Young Poussaint
+  - Amit Saindane
+  - Achala Vagal
+  - Christopher Whitlow
+  publisher: AJNR. American journal of neuroradiology
+  date: '2026-09-02'
+  link: https://pubmed.ncbi.nlm.nih.gov/41791836/
+  plugin: pubmed-direct.py
+  file: pubmed.yaml
+  doi: 10.3174/ajnr.A9279
 - id: pubmed:41760384
   title: 'Impact of Imaging Acquisition and Protocol Variability on Artificial Intelligence
     Model Performance: A Secondary Analysis of the ASFNR Artificial Intelligence Competition.'
@@ -99,33 +126,6 @@
   plugin: pubmed-direct.py
   file: pubmed.yaml
   doi: 10.3174/ajnr.A9266
-- id: pubmed:41791836
-  title: 'Current State of Artificial Intelligence Adoption and Implementation in
-    Neuroradiology Departments: Insights from a US National Survey.'
-  authors:
-  - Max Wintermark
-  - Jason W Allen
-  - Rahul Bhala
-  - Colin Derdeyn
-  - Ajay Gupta
-  - Christopher P Hess
-  - Joseph M Hoxworth
-  - Thierry Huisman
-  - Mahesh V Jayaraman
-  - Ajay Malhotra
-  - Alexander M McKinney
-  - Mahmud Mossa-Basha
-  - Bruno Policeni
-  - Tina Young Poussaint
-  - Amit Saindane
-  - Achala Vagal
-  - Christopher Whitlow
-  publisher: AJNR. American journal of neuroradiology
-  date: '2026-09-02'
-  link: https://pubmed.ncbi.nlm.nih.gov/41791836/
-  plugin: pubmed-direct.py
-  file: pubmed.yaml
-  doi: 10.3174/ajnr.A9279
 - id: pubmed:42419433
   title: 'A multimodal MRI-radiomics deep learning model for survival risk stratification
     after gamma knife radiosurgery in patients with brain metastases: A multicenter
@@ -548,6 +548,30 @@
   plugin: pubmed-direct.py
   file: pubmed.yaml
   doi: 10.1186/s12885-025-15222-5
+- id: pubmed:41145886
+  title: Longitudinal measures of monkey brain structure and activity through adolescence
+    predict cognitive maturation.
+  authors:
+  - Junda Zhu
+  - Clément M Garin
+  - Xue-Lian Qi
+  - Anna Machado
+  - Zhengyang Wang
+  - Suliann Ben Hamed
+  - Terrence R Stanford
+  - Emilio Salinas
+  - Christopher T Whitlow
+  - Adam W Anderson
+  - Xin Maizie Zhou
+  - Finnegan J Calabro
+  - Beatriz Luna
+  - Christos Constantinidis
+  publisher: Nature neuroscience
+  date: '2025-11-01'
+  link: https://pubmed.ncbi.nlm.nih.gov/41145886/
+  plugin: pubmed-direct.py
+  file: pubmed.yaml
+  doi: 10.1038/s41593-025-02076-0
 - id: pubmed:40717441
   title: The differential relationship between white matter cerebrovascular perfusion
     and microstructure between normal cognition and mild cognitive impairment.
@@ -589,30 +613,6 @@
   plugin: pubmed-direct.py
   file: pubmed.yaml
   doi: 10.1002/mds.30320
-- id: pubmed:41145886
-  title: Longitudinal measures of monkey brain structure and activity through adolescence
-    predict cognitive maturation.
-  authors:
-  - Junda Zhu
-  - Clément M Garin
-  - Xue-Lian Qi
-  - Anna Machado
-  - Zhengyang Wang
-  - Suliann Ben Hamed
-  - Terrence R Stanford
-  - Emilio Salinas
-  - Christopher T Whitlow
-  - Adam W Anderson
-  - Xin Maizie Zhou
-  - Finnegan J Calabro
-  - Beatriz Luna
-  - Christos Constantinidis
-  publisher: Nature neuroscience
-  date: '2025-11-01'
-  link: https://pubmed.ncbi.nlm.nih.gov/41145886/
-  plugin: pubmed-direct.py
-  file: pubmed.yaml
-  doi: 10.1038/s41593-025-02076-0
 - id: pubmed:40675469
   title: Multimodal radiopathomics signature for prediction of response to immunotherapy-based
     combination therapy in gastric cancer using interpretable machine learning.
@@ -1008,6 +1008,33 @@
   plugin: pubmed-direct.py
   file: pubmed.yaml
   doi: 10.3174/ajnr.A8469
+- id: pubmed:41409187
+  title: External validation of a genomic signature for oligometastatic non-small
+    cell lung cancer.
+  authors:
+  - Ariel R Choi
+  - Ralph B D'Agostino
+  - Claire M Lanier
+  - Sarah Glynn
+  - Patrick Young
+  - Michael K Farris
+  - Mohammed Abdulhaleem
+  - Yuezhu Wang
+  - Margaret R Smith
+  - Jimmy Ruiz
+  - Thomas W Lycan
+  - W Jeffrey Petty
+  - Christina K Cramer
+  - Wencheng Li
+  - Jing Su
+  - Christopher T Whitlow
+  - Fei Xing
+  - Michael D Chan
+  publisher: Journal of radiosurgery and SBRT
+  date: '2025-01-01'
+  link: https://pubmed.ncbi.nlm.nih.gov/41409187/
+  plugin: pubmed-direct.py
+  file: pubmed.yaml
 - id: pubmed:39803742
   title: Utilizing Quantitative Analysis of CSF Volume from Clinical T1-Weighted MRI
     to Predict Thrombectomy Outcomes.
@@ -1063,33 +1090,6 @@
   plugin: pubmed-direct.py
   file: pubmed.yaml
   doi: 10.1016/j.ebiom.2024.105541
-- id: pubmed:41409187
-  title: External validation of a genomic signature for oligometastatic non-small
-    cell lung cancer.
-  authors:
-  - Ariel R Choi
-  - Ralph B D'Agostino
-  - Claire M Lanier
-  - Sarah Glynn
-  - Patrick Young
-  - Michael K Farris
-  - Mohammed Abdulhaleem
-  - Yuezhu Wang
-  - Margaret R Smith
-  - Jimmy Ruiz
-  - Thomas W Lycan
-  - W Jeffrey Petty
-  - Christina K Cramer
-  - Wencheng Li
-  - Jing Su
-  - Christopher T Whitlow
-  - Fei Xing
-  - Michael D Chan
-  publisher: Journal of radiosurgery and SBRT
-  date: '2025-01-01'
-  link: https://pubmed.ncbi.nlm.nih.gov/41409187/
-  plugin: pubmed-direct.py
-  file: pubmed.yaml
 - id: pubmed:39235436
   title: 'Normative Neuroimaging Library: Designing a Comprehensive and Demographically
     Diverse Dataset of Healthy Controls to Support Traumatic Brain Injury Diagnostic
@@ -1630,6 +1630,57 @@
   plugin: pubmed-direct.py
   file: pubmed.yaml
   doi: 10.1016/j.wneu.2023.10.079
+- id: pubmed:39355617
+  title: Genomic signature for oligometastatic disease in non-small cell lung cancer
+    patients with brain metastases.
+  authors:
+  - Ariel R Choi
+  - Ralph B D'Agostino
+  - Michael K Farris
+  - Mohammed Abdulhaleem
+  - John C Hunting
+  - Yuezhu Wang
+  - Margaret R Smith
+  - Jimmy Ruiz
+  - Thomas W Lycan
+  - W Jeffrey Petty
+  - Christina K Cramer
+  - Stephen B Tatter
+  - Adrian W Laxton
+  - Jaclyn J White
+  - Wencheng Li
+  - Jing Su
+  - Christopher Whitlow
+  - Fei Xing
+  - Michael D Chan
+  publisher: Frontiers in endocrinology
+  date: '2024-01-01'
+  link: https://pubmed.ncbi.nlm.nih.gov/39355617/
+  plugin: pubmed-direct.py
+  file: pubmed.yaml
+  doi: 10.3389/fendo.2024.1364021
+- id: pubmed:38070839
+  title: Assessing cerebrovascular reactivity (CVR) in rhesus macaques (Macaca mulatta)
+    using a hypercapnic challenge and pseudo-continuous arterial spin labeling (pCASL).
+  authors:
+  - Brendan J Johnson
+  - Megan E Lipford
+  - Richard A Barcus
+  - John D Olson
+  - George W Schaaf
+  - Rachel N Andrews
+  - Jeongchul Kim
+  - Greg O Dugan
+  - Simon Deycmar
+  - Colin A Reed
+  - Christopher T Whitlow
+  - J Mark Cline
+  publisher: NeuroImage
+  date: '2024-01-01'
+  link: https://pubmed.ncbi.nlm.nih.gov/38070839/
+  plugin: pubmed-direct.py
+  file: pubmed.yaml
+  doi: 10.1016/j.neuroimage.2023.120491
 - id: pubmed:37463061
   title: 'CARE4Kids Study: Endophenotypes of Persistent Post-Concussive Symptoms in
     Adolescents: Study Rationale and Protocol.'
@@ -1663,57 +1714,6 @@
   plugin: pubmed-direct.py
   file: pubmed.yaml
   doi: 10.1089/neu.2023.0073
-- id: pubmed:38070839
-  title: Assessing cerebrovascular reactivity (CVR) in rhesus macaques (Macaca mulatta)
-    using a hypercapnic challenge and pseudo-continuous arterial spin labeling (pCASL).
-  authors:
-  - Brendan J Johnson
-  - Megan E Lipford
-  - Richard A Barcus
-  - John D Olson
-  - George W Schaaf
-  - Rachel N Andrews
-  - Jeongchul Kim
-  - Greg O Dugan
-  - Simon Deycmar
-  - Colin A Reed
-  - Christopher T Whitlow
-  - J Mark Cline
-  publisher: NeuroImage
-  date: '2024-01-01'
-  link: https://pubmed.ncbi.nlm.nih.gov/38070839/
-  plugin: pubmed-direct.py
-  file: pubmed.yaml
-  doi: 10.1016/j.neuroimage.2023.120491
-- id: pubmed:39355617
-  title: Genomic signature for oligometastatic disease in non-small cell lung cancer
-    patients with brain metastases.
-  authors:
-  - Ariel R Choi
-  - Ralph B D'Agostino
-  - Michael K Farris
-  - Mohammed Abdulhaleem
-  - John C Hunting
-  - Yuezhu Wang
-  - Margaret R Smith
-  - Jimmy Ruiz
-  - Thomas W Lycan
-  - W Jeffrey Petty
-  - Christina K Cramer
-  - Stephen B Tatter
-  - Adrian W Laxton
-  - Jaclyn J White
-  - Wencheng Li
-  - Jing Su
-  - Christopher Whitlow
-  - Fei Xing
-  - Michael D Chan
-  publisher: Frontiers in endocrinology
-  date: '2024-01-01'
-  link: https://pubmed.ncbi.nlm.nih.gov/39355617/
-  plugin: pubmed-direct.py
-  file: pubmed.yaml
-  doi: 10.3389/fendo.2024.1364021
 - id: pubmed:37961556
   title: 'Mediterranean Diet Protects Against a Neuroinflammatory Cortical Transcriptome:
     Associations with Brain Volumetrics, Peripheral Inflammation, Social Isolation
@@ -1915,25 +1915,6 @@
   plugin: pubmed-direct.py
   file: pubmed.yaml
   doi: 10.3174/ajnr.A7731
-- id: pubmed:36779071
-  title: Rapid-onset dystonia-parkinsonism is associated with reduced cerebral blood
-    flow without gray matter changes.
-  authors:
-  - Christopher T Whitlow
-  - Kyle M Atcheson
-  - Beverly M Snively
-  - Jared F Cook
-  - Jeongchul Kim
-  - Ihtsham U Haq
-  - Kathleen J Sweadner
-  - Laurie J Ozelius
-  - Allison Brashear
-  publisher: Frontiers in neurology
-  date: '2023-01-01'
-  link: https://pubmed.ncbi.nlm.nih.gov/36779071/
-  plugin: pubmed-direct.py
-  file: pubmed.yaml
-  doi: 10.3389/fneur.2023.1116723
 - id: pubmed:38023147
   title: Use of comprehensive genomic profiling for biomarker discovery for the management
     of non-small cell lung cancer brain metastases.
@@ -1962,6 +1943,25 @@
   plugin: pubmed-direct.py
   file: pubmed.yaml
   doi: 10.3389/fonc.2023.1214126
+- id: pubmed:36779071
+  title: Rapid-onset dystonia-parkinsonism is associated with reduced cerebral blood
+    flow without gray matter changes.
+  authors:
+  - Christopher T Whitlow
+  - Kyle M Atcheson
+  - Beverly M Snively
+  - Jared F Cook
+  - Jeongchul Kim
+  - Ihtsham U Haq
+  - Kathleen J Sweadner
+  - Laurie J Ozelius
+  - Allison Brashear
+  publisher: Frontiers in neurology
+  date: '2023-01-01'
+  link: https://pubmed.ncbi.nlm.nih.gov/36779071/
+  plugin: pubmed-direct.py
+  file: pubmed.yaml
+  doi: 10.3389/fneur.2023.1116723
 - id: pubmed:36335526
   title: 'Long term survivors of stereotactic radiosurgery for brain metastases: do
     distant brain failures reach a plateau and what factors are associated with a
@@ -2039,25 +2039,6 @@
   plugin: pubmed-direct.py
   file: pubmed.yaml
   doi: 10.1093/nop/npac032
-- id: pubmed:35953274
-  title: 'Amyloid-Related Imaging Abnormalities with Emerging Alzheimer Disease Therapeutics:
-    Detection and Reporting Recommendations for Clinical Practice.'
-  authors:
-  - P M Cogswell
-  - J A Barakos
-  - F Barkhof
-  - T S Benzinger
-  - C R Jack
-  - T Y Poussaint
-  - C A Raji
-  - V K Ramanan
-  - C T Whitlow
-  publisher: AJNR. American journal of neuroradiology
-  date: '2022-09-01'
-  link: https://pubmed.ncbi.nlm.nih.gov/35953274/
-  plugin: pubmed-direct.py
-  file: pubmed.yaml
-  doi: 10.3174/ajnr.A7586
 - id: pubmed:36053126
   title: MEG measured delta waves increase in adolescents after concussion.
   authors:
@@ -2077,6 +2058,25 @@
   plugin: pubmed-direct.py
   file: pubmed.yaml
   doi: 10.1002/brb3.2720
+- id: pubmed:35953274
+  title: 'Amyloid-Related Imaging Abnormalities with Emerging Alzheimer Disease Therapeutics:
+    Detection and Reporting Recommendations for Clinical Practice.'
+  authors:
+  - P M Cogswell
+  - J A Barakos
+  - F Barkhof
+  - T S Benzinger
+  - C R Jack
+  - T Y Poussaint
+  - C A Raji
+  - V K Ramanan
+  - C T Whitlow
+  publisher: AJNR. American journal of neuroradiology
+  date: '2022-09-01'
+  link: https://pubmed.ncbi.nlm.nih.gov/35953274/
+  plugin: pubmed-direct.py
+  file: pubmed.yaml
+  doi: 10.3174/ajnr.A7586
 - id: pubmed:35986059
   title: Early-stage COVID-19 pandemic observations on pulmonary embolism using nationwide
     multi-institutional data harvesting.
@@ -2313,75 +2313,6 @@
   plugin: pubmed-direct.py
   file: pubmed.yaml
   doi: 10.1007/s11060-022-03951-7
-- id: pubmed:35310523
-  title: Early Alzheimer's disease-like reductions in gray matter and cognitive function
-    with aging in nonhuman primates.
-  authors:
-  - Brett M Frye
-  - Suzanne Craft
-  - Thomas C Register
-  - Jeongchul Kim
-  - Christopher T Whitlow
-  - Richard A Barcus
-  - Samuel N Lockhart
-  - Kiran Kumar Solingapuram Sai
-  - Carol A Shively
-  publisher: Alzheimer's & dementia (New York, N. Y.)
-  date: '2022-01-01'
-  link: https://pubmed.ncbi.nlm.nih.gov/35310523/
-  plugin: pubmed-direct.py
-  file: pubmed.yaml
-  doi: 10.1002/trc2.12284
-- id: pubmed:36275134
-  title: Upfront immunotherapy leads to lower brain metastasis velocity in patients
-    undergoing stereotactic radiosurgery for brain metastases.
-  authors:
-  - Mohammed Abdulhaleem
-  - Emmanuel Scott
-  - Hannah Johnston
-  - Scott Isom
-  - Claire Lanier
-  - Michael LeCompte
-  - Christina K Cramer
-  - Jimmy Ruiz
-  - Hui-Wen Lo
-  - Kuonosuke Watabe
-  - Stacey O'Neill
-  - Christopher Whitlow
-  - Stephen B Tatter
-  - Adrian W Laxton
-  - Jing Su
-  - Michael D Chan
-  publisher: Journal of radiosurgery and SBRT
-  date: '2022-01-01'
-  link: https://pubmed.ncbi.nlm.nih.gov/36275134/
-  plugin: pubmed-direct.py
-  file: pubmed.yaml
-- id: pubmed:35814618
-  title: Vascular and microstructural markers of cognitive pathology.
-  authors:
-  - Claudia Coffin
-  - Cynthia K Suerken
-  - James R Bateman
-  - Christopher T Whitlow
-  - Benjamin J Williams
-  - Mark A Espeland
-  - Bonnie C Sachs
-  - Maryjo Cleveland
-  - Mia Yang
-  - Samantha Rogers
-  - Kathleen M Hayden
-  - Laura D Baker
-  - Jeff Williamson
-  - Suzanne Craft
-  - Timothy M Hughes
-  - Samuel N Lockhart
-  publisher: Alzheimer's & dementia (Amsterdam, Netherlands)
-  date: '2022-01-01'
-  link: https://pubmed.ncbi.nlm.nih.gov/35814618/
-  plugin: pubmed-direct.py
-  file: pubmed.yaml
-  doi: 10.1002/dad2.12332
 - id: pubmed:35295607
   title: Initial Evaluations of the Microtubule-Based PET Radiotracer, [11C]MPC-6827
     in a Rodent Model of Cocaine Abuse.
@@ -2401,6 +2332,25 @@
   plugin: pubmed-direct.py
   file: pubmed.yaml
   doi: 10.3389/fmed.2022.817274
+- id: pubmed:35310523
+  title: Early Alzheimer's disease-like reductions in gray matter and cognitive function
+    with aging in nonhuman primates.
+  authors:
+  - Brett M Frye
+  - Suzanne Craft
+  - Thomas C Register
+  - Jeongchul Kim
+  - Christopher T Whitlow
+  - Richard A Barcus
+  - Samuel N Lockhart
+  - Kiran Kumar Solingapuram Sai
+  - Carol A Shively
+  publisher: Alzheimer's & dementia (New York, N. Y.)
+  date: '2022-01-01'
+  link: https://pubmed.ncbi.nlm.nih.gov/35310523/
+  plugin: pubmed-direct.py
+  file: pubmed.yaml
+  doi: 10.1002/trc2.12284
 - id: pubmed:36314205
   title: Hypertensive Aspects of Cardiometabolic Disorders Are Associated with Lower
     Brain Microstructure, Perfusion, and Cognition.
@@ -2427,6 +2377,56 @@
   plugin: pubmed-direct.py
   file: pubmed.yaml
   doi: 10.3233/JAD-220646
+- id: pubmed:35814618
+  title: Vascular and microstructural markers of cognitive pathology.
+  authors:
+  - Claudia Coffin
+  - Cynthia K Suerken
+  - James R Bateman
+  - Christopher T Whitlow
+  - Benjamin J Williams
+  - Mark A Espeland
+  - Bonnie C Sachs
+  - Maryjo Cleveland
+  - Mia Yang
+  - Samantha Rogers
+  - Kathleen M Hayden
+  - Laura D Baker
+  - Jeff Williamson
+  - Suzanne Craft
+  - Timothy M Hughes
+  - Samuel N Lockhart
+  publisher: Alzheimer's & dementia (Amsterdam, Netherlands)
+  date: '2022-01-01'
+  link: https://pubmed.ncbi.nlm.nih.gov/35814618/
+  plugin: pubmed-direct.py
+  file: pubmed.yaml
+  doi: 10.1002/dad2.12332
+- id: pubmed:36275134
+  title: Upfront immunotherapy leads to lower brain metastasis velocity in patients
+    undergoing stereotactic radiosurgery for brain metastases.
+  authors:
+  - Mohammed Abdulhaleem
+  - Emmanuel Scott
+  - Hannah Johnston
+  - Scott Isom
+  - Claire Lanier
+  - Michael LeCompte
+  - Christina K Cramer
+  - Jimmy Ruiz
+  - Hui-Wen Lo
+  - Kuonosuke Watabe
+  - Stacey O'Neill
+  - Christopher Whitlow
+  - Stephen B Tatter
+  - Adrian W Laxton
+  - Jing Su
+  - Michael D Chan
+  publisher: Journal of radiosurgery and SBRT
+  date: '2022-01-01'
+  link: https://pubmed.ncbi.nlm.nih.gov/36275134/
+  plugin: pubmed-direct.py
+  file: pubmed.yaml
 - id: pubmed:36213243
   title: 'Corrigendum: Relationship between cerebrovascular reactivity and cognition
     among people with risk of cognitive decline.'
